@@ -59,10 +59,10 @@ export default function LoginPage() {
             Role-Based Institutional Authentication
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Sign In to SmartBite
+            Sign In to Bhojan IQ
           </h1>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            SmartBite automatically routes you to your authorized workspace based on your verified role: Mess Owner, Student, or Super Admin.
+            Bhojan IQ automatically routes you to your authorized workspace based on your verified role: Mess Owner, Student, or Super Admin.
           </p>
 
           <div className="space-y-3 pt-1">
@@ -186,7 +186,7 @@ export default function LoginPage() {
             </form>
 
             <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600">
-              <span>New to SmartBite?</span>
+              <span>New to Bhojan IQ?</span>
               <Link
                 to="/register"
                 className="font-bold text-brand-800 hover:underline inline-flex items-center gap-1"

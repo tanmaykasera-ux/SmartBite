@@ -198,7 +198,7 @@ const howItWorksSteps = [
   {
     step: '03',
     icon: Cpu,
-    title: 'SmartBite Calculates Expected Plates',
+    title: 'Bhojan IQ Calculates Expected Plates',
     description:
       'Our analytics engine subtracts students marked "Not Coming" and historical silent no-shows from enrolled students, then adds walk-in guest and safety buffers.',
     previewTitle: 'Expected Plates + Buffer',
@@ -373,7 +373,7 @@ export default function LandingPage() {
                   Institutional Mess Attendance &amp; Waste Reduction SaaS
                 </Badge>
                 <Badge variant="neutral" icon={ShieldCheck}>
-                  Eat Smart. Waste Less.
+                  Waste less. Serve better.
                 </Badge>
               </div>
 
@@ -383,10 +383,10 @@ export default function LandingPage() {
               </h1>
 
               <p className="text-lg sm:text-xl text-slate-600 leading-relaxed">
-                SmartBite helps institutional kitchens forecast meal attendance in plates, publish weekly menus, and reduce avoidable food waste.
+                Bhojan IQ helps institutional kitchens forecast meal attendance in plates, publish weekly menus, and reduce avoidable food waste.
               </p>
 
-              {/* Primary CTA: Login to SmartBite | Secondary: Explore Features + Understated Demo Link */}
+              {/* Primary CTA: Login to Bhojan IQ | Secondary: Explore Features + Understated Demo Link */}
               <div className="space-y-3 pt-1">
                 <div className="flex flex-wrap items-center gap-3.5">
                   <Button
@@ -395,7 +395,7 @@ export default function LandingPage() {
                     to="/login"
                     icon={ArrowRight}
                   >
-                    Login to SmartBite
+                    Login to Bhojan IQ
                   </Button>
                   <Button
                     variant="secondary"
@@ -592,7 +592,7 @@ export default function LandingPage() {
                   <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
                   <span className="ml-2 text-[11px] font-semibold text-brand-200">
-                    SmartBite Mess Owner Command Center — Interactive Preview
+                    Bhojan IQ Mess Owner Command Center — Interactive Preview
                   </span>
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-400/20 text-amber-300 border border-amber-400/40">
                     Sample Preview • Illustrative Data
@@ -683,7 +683,7 @@ export default function LandingPage() {
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
                     <p className="text-xs font-bold text-slate-700">
-                      Illustrative Weekly Kitchen Prep (plates): Unassisted vs. SmartBite Guided
+                      Illustrative Weekly Kitchen Prep (plates): Unassisted vs. Bhojan IQ Guided
                     </p>
                     <span className="text-[11px] font-bold text-brand-700">
                       Sample preview chart
@@ -706,7 +706,7 @@ export default function LandingPage() {
               badgeIcon={UtensilsCrossed}
               title="Fresh Meals,"
               highlight="Less Waste"
-              subtitle="SmartBite is built around real campus dining—helping kitchens serve hot, freshly prepared Indian staples in the right plate quantities every day."
+              subtitle="Bhojan IQ is built around real campus dining—helping kitchens serve hot, freshly prepared Indian staples in the right plate quantities every day."
             />
           </RevealOnScroll>
 
@@ -846,7 +846,7 @@ export default function LandingPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <RevealOnScroll className="lg:col-span-7 space-y-4">
               <Badge variant="dark" icon={Sparkles}>
-                The SmartBite Solution Suite
+                The Bhojan IQ Solution Suite
               </Badge>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
                 Five Connected Intelligence Pillars for{' '}
@@ -855,7 +855,7 @@ export default function LandingPage() {
                 </span>
               </h2>
               <p className="text-base text-brand-100/90 leading-relaxed">
-                SmartBite replaces kitchen guesswork with closed-loop workflows connecting published weekly menus, per-meal attendance polls, plate forecasting, and daily waste tracking.
+                Bhojan IQ replaces kitchen guesswork with closed-loop workflows connecting published weekly menus, per-meal attendance polls, plate forecasting, and daily waste tracking.
               </p>
             </RevealOnScroll>
 
@@ -878,7 +878,7 @@ export default function LandingPage() {
                       Students eat free &amp; retain 100% entitlement; operators cut waste
                     </p>
                   </div>
-                  <Badge variant="dark">Eat Smart</Badge>
+                  <Badge variant="dark">Waste Less</Badge>
                 </div>
               </div>
             </RevealOnScroll>
@@ -931,7 +931,7 @@ export default function LandingPage() {
             <SectionHeader
               badge="Simple 4-Step Daily Workflow"
               badgeIcon={ChefHat}
-              title="How SmartBite Works in Your"
+              title="How Bhojan IQ Works in Your"
               highlight="Campus Mess"
               subtitle="From menu publication to batch cooking quantities in four connected steps—while preserving every student’s dining entitlement."
             />
@@ -1239,8 +1239,8 @@ export default function LandingPage() {
               badge="Institutional Value Proposition"
               badgeIcon={TrendingUp}
               title="Why Mess Owners, Hostel Wardens &"
-              highlight="Colleges Choose SmartBite"
-              subtitle="SmartBite aligns plate-level operational efficiency for mess operators with weekly menu clarity and zero restrictions for students."
+              highlight="Colleges Choose Bhojan IQ"
+              subtitle="Bhojan IQ aligns plate-level operational efficiency for mess operators with weekly menu clarity and zero restrictions for students."
             />
           </RevealOnScroll>
 
@@ -1282,7 +1282,7 @@ export default function LandingPage() {
               badgeIcon={Building2}
               title="Transparent Institutional Plans."
               highlight="Always 100% Free for Students."
-              subtitle="All pricing below is indicative proposed pricing for institutional kitchens and mess operators. Students never pay to use SmartBite."
+              subtitle="All pricing below is indicative proposed pricing for institutional kitchens and mess operators. Students never pay to use Bhojan IQ."
             />
           </RevealOnScroll>
 
@@ -1407,7 +1407,7 @@ export default function LandingPage() {
                   Request a Product Demonstration
                 </Badge>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-                  See SmartBite in Action for Your Mess or Campus.
+                  See Bhojan IQ in Action for Your Mess or Campus.
                 </h2>
                 <p className="text-sm sm:text-base text-brand-100/90 leading-relaxed">
                   Schedule a personalized walkthrough with our FoodTech team. We will model your daily plate turnout, demonstrate our weekly menu planner and waste calculators, and help you set up a pilot.
@@ -1538,7 +1538,7 @@ export default function LandingPage() {
                                 work_email: e.target.value,
                               })
                             }
-                            placeholder="owner@campusmess.edu"
+                            placeholder="owner@yourdomain.example"
                             className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-700"
                           />
                         </div>
@@ -1559,7 +1559,7 @@ export default function LandingPage() {
                                 phone: e.target.value,
                               })
                             }
-                            placeholder="+91 98450 22190"
+                            placeholder="+91 00000 00000"
                             className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-700"
                           />
                         </div>

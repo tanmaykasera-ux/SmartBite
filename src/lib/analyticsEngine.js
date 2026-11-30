@@ -1,5 +1,5 @@
 /**
- * Mealwise (SmartBite) Plate-Based Analytics & Forecasting Engine
+ * Bhojan IQ Plate-Based Analytics & Forecasting Engine
  *
  * Key Institutional Rules:
  * 1. A mess cooks a fixed menu for everyone enrolled. Everything is counted in PLATES per meal.

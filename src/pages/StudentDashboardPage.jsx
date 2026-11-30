@@ -268,14 +268,14 @@ export default function StudentDashboardPage() {
         <div className="p-4 space-y-5">
           <div className="flex items-center justify-between pb-3 border-b border-brand-900">
             <Link to="/" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-brand-700 flex items-center justify-center text-white">
-                <Leaf className="w-5 h-5" />
+              <div className="w-9 h-9 rounded-xl bg-brand-800 border border-brand-700 flex items-center justify-center text-saffron-400">
+                <UtensilsCrossed className="w-5 h-5" />
               </div>
               <div>
-                <span className="text-base font-extrabold text-white tracking-tight">
-                  Smart<span className="text-brand-400">Bite</span>
+                <span className="text-base font-display font-extrabold text-white tracking-tight">
+                  Bhojan <span className="text-saffron-400">IQ</span>
                 </span>
-                <p className="text-[10px] text-brand-300 font-semibold">
+                <p className="text-[10px] text-brand-200 font-semibold">
                   Free Student Portal
                 </p>
               </div>
@@ -359,8 +359,8 @@ export default function StudentDashboardPage() {
           <aside className="relative z-10 w-72 bg-brand-950 text-brand-100 h-full flex flex-col justify-between p-4 overflow-y-auto">
             <div className="space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-brand-900">
-                <span className="text-base font-extrabold text-white">
-                  Smart<span className="text-brand-400">Bite</span> Student
+                <span className="text-base font-display font-extrabold text-white">
+                  Bhojan <span className="text-saffron-400">IQ</span> Student
                 </span>
                 <button
                   type="button"

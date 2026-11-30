@@ -130,7 +130,7 @@ export default function FeaturesPage() {
               <div className="space-y-3 pt-2">
                 <div className="flex flex-wrap gap-3">
                   <Button variant="primary" size="lg" to="/login" icon={ArrowRight}>
-                    Login to SmartBite
+                    Login to Bhojan IQ
                   </Button>
                   <Button
                     variant="secondary"
@@ -142,7 +142,7 @@ export default function FeaturesPage() {
                   </Button>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Evaluating SmartBite for your campus?{' '}
+                  Evaluating Bhojan IQ for your campus?{' '}
                   <Button
                     variant="ghost"
                     size="sm"
@@ -232,7 +232,7 @@ export default function FeaturesPage() {
             badge="Interactive Recharts Analytics • Sample Preview"
             title="Actionable Kitchen Intelligence,"
             highlight="Not Just Spreadsheets"
-            subtitle="Illustrative preview of how SmartBite visualizes batch preparation versus consumption and student participation across meal sessions."
+            subtitle="Illustrative preview of how Bhojan IQ visualizes batch preparation versus consumption and student participation across meal sessions."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -295,7 +295,7 @@ export default function FeaturesPage() {
               to="/login"
               icon={ArrowRight}
             >
-              Login to SmartBite
+              Login to Bhojan IQ
             </Button>
             <Button
               variant="secondary"

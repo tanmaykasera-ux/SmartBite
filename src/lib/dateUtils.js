@@ -1,4 +1,4 @@
-// Timezone-safe date, weekly planner, and poll timing utilities for SmartBite
+// Timezone-safe date, weekly planner, and poll timing utilities for Bhojan IQ
 // Standardized on India Standard Time (Asia/Kolkata, UTC+05:30)
 
 export const IST_TIMEZONE = 'Asia/Kolkata';

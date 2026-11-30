@@ -95,12 +95,12 @@ export async function submitDemoRequest(payload = {}) {
     return { ...cleanRow };
   }
 
-  const existing = JSON.parse(localStorage.getItem('smartbite_demo_requests') || '[]');
+  const existing = JSON.parse(localStorage.getItem('bhojaniq_demo_requests') || '[]');
   const record = {
     ...cleanRow,
     created_at: new Date().toISOString(),
   };
-  localStorage.setItem('smartbite_demo_requests', JSON.stringify([record, ...existing]));
+  localStorage.setItem('bhojaniq_demo_requests', JSON.stringify([record, ...existing]));
   return record;
 }
 
@@ -135,11 +135,11 @@ export async function submitContactMessage(payload = {}) {
     return { ...cleanRow };
   }
 
-  const existing = JSON.parse(localStorage.getItem('smartbite_contact_messages') || '[]');
+  const existing = JSON.parse(localStorage.getItem('bhojaniq_contact_messages') || '[]');
   const record = {
     ...cleanRow,
     created_at: new Date().toISOString(),
   };
-  localStorage.setItem('smartbite_contact_messages', JSON.stringify([record, ...existing]));
+  localStorage.setItem('bhojaniq_contact_messages', JSON.stringify([record, ...existing]));
   return record;
 }

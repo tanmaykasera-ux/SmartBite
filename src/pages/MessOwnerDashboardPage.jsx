@@ -125,15 +125,15 @@ export default function MessOwnerDashboardPage() {
           {/* Brand Logo + Collapse Toggle */}
           <div className="flex items-center justify-between pb-3 border-b border-brand-900">
             <Link to="/" className="flex items-center gap-2.5 overflow-hidden">
-              <div className="w-9 h-9 rounded-xl bg-brand-700 flex items-center justify-center text-white shrink-0">
-                <Leaf className="w-5 h-5" />
+              <div className="w-9 h-9 rounded-xl bg-brand-800 border border-brand-700 flex items-center justify-center text-saffron-400 shrink-0">
+                <Utensils className="w-5 h-5" />
               </div>
               {!sidebarCollapsed && (
                 <div className="truncate">
-                  <span className="text-base font-extrabold text-white tracking-tight">
-                    Smart<span className="text-brand-400">Bite</span>
+                  <span className="text-base font-display font-extrabold text-white tracking-tight">
+                    Bhojan <span className="text-saffron-400">IQ</span>
                   </span>
-                  <p className="text-[10px] text-brand-300 truncate">
+                  <p className="text-[10px] text-brand-200 truncate">
                     Mess Owner Platform
                   </p>
                 </div>
@@ -234,11 +234,11 @@ export default function MessOwnerDashboardPage() {
             <div className="space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-brand-900">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-brand-700 flex items-center justify-center text-white">
-                    <Leaf className="w-5 h-5" />
+                  <div className="w-9 h-9 rounded-xl bg-brand-800 border border-brand-700 flex items-center justify-center text-saffron-400">
+                    <Utensils className="w-5 h-5" />
                   </div>
-                  <span className="text-base font-extrabold text-white">
-                    Smart<span className="text-brand-400">Bite</span>
+                  <span className="text-base font-display font-extrabold text-white">
+                    Bhojan <span className="text-saffron-400">IQ</span>
                   </span>
                 </div>
                 <button

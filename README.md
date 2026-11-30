@@ -1,6 +1,6 @@
-# Mealwise (SmartBite) — Eat Smart. Waste Less.
+# Bhojan IQ — Waste less. Serve better.
 
-**Mealwise (SmartBite)** is an institutional dining management platform designed for **college messes, university hostels, institutional kitchens, and campus cafeterias**.
+**Bhojan IQ** is an institutional dining management platform designed for **college messes, university hostels, institutional kitchens, and campus cafeterias**.
 
 ---
 
@@ -13,7 +13,7 @@
 3. **Unconditional Student Meal Entitlement:**
    Every enrolled student defaults to **Attending** (`1 plate`). Students only mark *"I will NOT be coming"* when they plan to skip a meal, and **students never lose their meal entitlement in any case**.
 4. **Institutional SaaS (Not a Food Delivery App):**
-   SmartBite is **not** an online food ordering or commercial restaurant delivery website.
+   Bhojan IQ is **not** an online food ordering or commercial restaurant delivery website.
 
 ---
 

@@ -15,7 +15,7 @@ export default function ProtectedRoute({ allowedRoles = [], children }) {
         <div className="flex flex-col items-center gap-3">
           <div className="w-10 h-10 rounded-full border-3 border-brand-200 border-t-brand-800 animate-spin" />
           <p className="text-sm font-medium text-slate-600">
-            Verifying SmartBite Role &amp; Session...
+            Verifying Bhojan IQ Role &amp; Session...
           </p>
         </div>
       </div>

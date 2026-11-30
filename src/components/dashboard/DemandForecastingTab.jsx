@@ -140,7 +140,7 @@ export default function DemandForecastingTab({ onNavigateTab }) {
                 Insufficient Data for Historical Silent No-Show Deduction ({dataSufficiency.historicalDaysCount} / {dataSufficiency.minimumRequiredDays} Records)
               </p>
               <p className="text-xs text-amber-800 mt-0.5 leading-relaxed">
-                SmartBite never fabricates AI predictions when historical data is insufficient. Until at least {dataSufficiency.minimumRequiredDays} past meal records with actual plates served are logged, silent no-show deductions are set to <strong>0 plates</strong> and forecasts rely strictly on enrolled students minus poll opt-outs plus configured buffers.
+                Bhojan IQ never fabricates AI predictions when historical data is insufficient. Until at least {dataSufficiency.minimumRequiredDays} past meal records with actual plates served are logged, silent no-show deductions are set to <strong>0 plates</strong> and forecasts rely strictly on enrolled students minus poll opt-outs plus configured buffers.
               </p>
             </div>
           </div>

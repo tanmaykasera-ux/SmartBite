@@ -221,7 +221,7 @@ export default function RegisterPage() {
             Role-Based Registration
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Create Your SmartBite Account
+            Create Your Bhojan IQ Account
           </h1>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
             Register as a <strong>Mess Owner</strong> to manage weekly menus, attendance polls, and plate demand forecasting, or register as a <strong>Student</strong> for free weekly menu and meal attendance access.

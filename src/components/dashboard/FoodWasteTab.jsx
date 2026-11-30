@@ -376,19 +376,19 @@ export default function FoodWasteTab() {
                   <Bar
                     dataKey="platesPrepared"
                     name="Plates Prepared"
-                    fill="#1f5440"
+                    fill="#14532D"
                     radius={[6, 6, 0, 0]}
                   />
                   <Bar
                     dataKey="platesServed"
                     name="Plates Served"
-                    fill="#418c6e"
+                    fill="#15803d"
                     radius={[6, 6, 0, 0]}
                   />
                   <Bar
                     dataKey="leftoverPlates"
                     name="Leftover Plates"
-                    fill="#d97706"
+                    fill="#F59E0B"
                     radius={[6, 6, 0, 0]}
                   />
                 </BarChart>

@@ -260,17 +260,17 @@ export function AuthProvider({ children }) {
             data: { session },
           } = await supabase.auth.getSession();
           if (session?.user && mounted) {
-            localStorage.removeItem('smartbite_demo_session');
+            localStorage.removeItem('bhojaniq_demo_session');
             const profileUser = await loadUserProfileFromSupabase(session.user);
             if (mounted) setUser(profileUser);
           } else {
-            const savedDemo = localStorage.getItem('smartbite_demo_session');
+            const savedDemo = localStorage.getItem('bhojaniq_demo_session');
             if (savedDemo && mounted) {
               try {
                 const parsed = JSON.parse(savedDemo);
                 if (parsed?.isDemoUser) setUser(parsed);
               } catch {
-                localStorage.removeItem('smartbite_demo_session');
+                localStorage.removeItem('bhojaniq_demo_session');
               }
             }
           }
@@ -284,11 +284,11 @@ export function AuthProvider({ children }) {
           data: { subscription },
         } = supabase.auth.onAuthStateChange(async (_event, session) => {
           if (session?.user) {
-            localStorage.removeItem('smartbite_demo_session');
+            localStorage.removeItem('bhojaniq_demo_session');
             const profileUser = await loadUserProfileFromSupabase(session.user);
             if (mounted) setUser(profileUser);
           } else {
-            const demoSaved = localStorage.getItem('smartbite_demo_session');
+            const demoSaved = localStorage.getItem('bhojaniq_demo_session');
             if (!demoSaved && mounted) setUser(null);
           }
         });
@@ -296,12 +296,12 @@ export function AuthProvider({ children }) {
         return () => subscription.unsubscribe();
       } else {
         // Demo Mode: restore demo session if present
-        const savedDemo = localStorage.getItem('smartbite_demo_session');
+        const savedDemo = localStorage.getItem('bhojaniq_demo_session');
         if (savedDemo) {
           try {
             setUser(JSON.parse(savedDemo));
           } catch {
-            localStorage.removeItem('smartbite_demo_session');
+            localStorage.removeItem('bhojaniq_demo_session');
           }
         }
         if (mounted) setLoading(false);
@@ -324,7 +324,7 @@ export function AuthProvider({ children }) {
       );
     }
 
-    localStorage.removeItem('smartbite_demo_session');
+    localStorage.removeItem('bhojaniq_demo_session');
     const { data, error } = await supabase.auth.signInWithPassword({
       email,
       password,
@@ -374,19 +374,19 @@ export function AuthProvider({ children }) {
       },
       super_admin: {
         id: 'demo-admin-001',
-        email: 'superadmin@smartbite.ai',
-        fullName: 'SmartBite Platform Admin',
-        full_name: 'SmartBite Platform Admin',
+        email: 'superadmin@yourdomain.example',
+        fullName: 'Bhojan IQ Platform Admin',
+        full_name: 'Bhojan IQ Platform Admin',
         role: 'super_admin',
         messId: 'mess-demo-001',
-        collegeName: 'SmartBite HQ Governance',
+        collegeName: 'Bhojan IQ HQ Governance',
         entitlementActive: true,
         isDemoUser: true,
       },
     };
 
     const chosen = demoProfiles[role] || demoProfiles.mess_owner;
-    localStorage.setItem('smartbite_demo_session', JSON.stringify(chosen));
+    localStorage.setItem('bhojaniq_demo_session', JSON.stringify(chosen));
     setUser(chosen);
     return { user: chosen };
   };
@@ -424,7 +424,7 @@ export function AuthProvider({ children }) {
       );
     }
 
-    localStorage.removeItem('smartbite_demo_session');
+    localStorage.removeItem('bhojaniq_demo_session');
 
     let resolvedMessId = messId || null;
     let resolvedMessName = messName || null;
@@ -705,8 +705,8 @@ export function AuthProvider({ children }) {
   };
 
   const logout = async () => {
-    localStorage.removeItem('smartbite_demo_session');
-    localStorage.removeItem('smartbite_user');
+    localStorage.removeItem('bhojaniq_demo_session');
+    localStorage.removeItem('bhojaniq_user');
     if (isSupabaseConfigured && supabase) {
       await supabase.auth.signOut();
     }

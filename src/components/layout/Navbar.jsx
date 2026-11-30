@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
-  Leaf,
+  UtensilsCrossed,
   Menu,
   X,
   ArrowRight,
@@ -49,29 +49,29 @@ export default function Navbar() {
   const dashboardUrl = user ? getDashboardPathForRole(user.role) : '/mess-owner-dashboard';
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-cream-50/95 backdrop-blur-md border-b border-slate-200/80">
+    <header className="sticky top-0 z-50 w-full bg-cream-50/95 backdrop-blur-md border-b border-amber-200/70">
       {/* Top Status & Business Model Strip */}
-      <div className="bg-brand-950 text-brand-50 text-xs py-2 px-4">
+      <div className="bg-brand-800 text-brand-50 text-xs py-2 px-4">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
-            <ShieldCheck className="w-3.5 h-3.5 text-brand-400 shrink-0" />
+            <ShieldCheck className="w-3.5 h-3.5 text-saffron-400 shrink-0" />
             <span className="truncate sm:whitespace-normal">
-              <strong className="font-semibold text-white">Eat Smart. Waste Less.</strong>{' '}
+              <strong className="font-semibold text-saffron-300">Waste less. Serve better.</strong>{' '}
               <span className="hidden sm:inline">
-                Institutional FoodTech SaaS — Free for Students • Unconditional Meal Entitlement Guaranteed
+                Bhojan IQ Institutional Mess Platform — Free for Students • Unconditional Meal Entitlement Guaranteed
               </span>
               <span className="sm:hidden">Free for Students • 100% Entitled</span>
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-3 shrink-0">
             {!isSupabaseConfigured ? (
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/30 text-[11px] font-semibold">
-                <AlertCircle className="w-3 h-3 text-amber-300" />
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-saffron-500/20 text-saffron-200 border border-saffron-400/30 text-[11px] font-semibold">
+                <AlertCircle className="w-3 h-3 text-saffron-300" />
                 Demo Mode (Supabase .env Not Connected)
               </span>
             ) : (
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-800 text-brand-200 border border-brand-700 text-[11px] font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-900 text-brand-100 border border-brand-700 text-[11px] font-semibold">
+                <span className="w-1.5 h-1.5 rounded-full bg-saffron-400 animate-pulse" />
                 Supabase Live Connected
               </span>
             )}
@@ -82,19 +82,19 @@ export default function Navbar() {
       {/* Main Navbar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20 gap-3">
-          {/* 1. SmartBite Logo */}
+          {/* 1. Bhojan IQ Logo Wordmark */}
           <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-brand-800 flex items-center justify-center text-white shadow-sm group-hover:bg-brand-900 transition-colors">
-              <Leaf className="w-5 h-5" />
+            <div className="w-10 h-10 rounded-2xl bg-brand-800 flex items-center justify-center text-saffron-400 shadow-sm group-hover:bg-brand-900 transition-colors border border-brand-700">
+              <UtensilsCrossed className="w-5 h-5" />
             </div>
             <div>
-              <div className="flex items-center gap-1.5">
-                <span className="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">
-                  Smart<span className="text-brand-700">Bite</span>
+              <div className="flex items-center gap-1">
+                <span className="text-lg sm:text-xl font-display font-extrabold tracking-tight text-brand-800">
+                  Bhojan <span className="text-saffron-500">IQ</span>
                 </span>
               </div>
-              <p className="text-[10px] sm:text-[11px] font-medium text-slate-500 -mt-0.5">
-                Eat Smart. Waste Less.
+              <p className="text-[10px] sm:text-[11px] font-medium text-[#6B7280] -mt-0.5">
+                Waste less. Serve better.
               </p>
             </div>
           </Link>
@@ -113,10 +113,10 @@ export default function Navbar() {
                   key={link.name}
                   to={link.path}
                   onClick={(e) => handleNavClick(e, link)}
-                  className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-brand-50 text-brand-800 font-semibold'
-                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/70'
+                      ? 'bg-cream-100 text-brand-800 font-semibold border border-saffron-300/60'
+                      : 'text-[#6B7280] hover:text-[#1F2937] hover:bg-cream-100/70'
                   }`}
                 >
                   {link.name}
@@ -133,7 +133,7 @@ export default function Navbar() {
                   variant="secondary"
                   size="sm"
                   to="/request-demo"
-                  className="border-brand-700/60 text-brand-800 hover:bg-brand-50"
+                  className="border-brand-800/60 text-brand-800 hover:bg-cream-100"
                 >
                   Get a Demo
                 </Button>
@@ -153,7 +153,7 @@ export default function Navbar() {
                 <button
                   type="button"
                   onClick={handleLogout}
-                  className="p-2.5 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition-colors"
+                  className="p-2.5 rounded-full text-[#6B7280] hover:text-[#1F2937] hover:bg-cream-100 transition-colors"
                   title="Log Out"
                 >
                   <LogOut className="w-4 h-4" />
@@ -165,7 +165,7 @@ export default function Navbar() {
                   variant="secondary"
                   size="sm"
                   to="/request-demo"
-                  className="border-brand-700/60 text-brand-800 hover:bg-brand-50"
+                  className="border-brand-800/60 text-brand-800 hover:bg-cream-100"
                 >
                   Get a Demo
                 </Button>
@@ -207,7 +207,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-700"
+              className="p-2.5 rounded-full text-[#1F2937] hover:bg-cream-100 focus:outline-none focus:ring-2 focus:ring-saffron-500"
               aria-label="Toggle Menu"
               aria-expanded={mobileMenuOpen}
             >
@@ -219,14 +219,14 @@ export default function Navbar() {
 
       {/* Mobile Dropdown: Login is Primary Full-Width Dark-Green CTA; Get a Demo is Secondary Outlined Underneath */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-4 shadow-lg">
+        <div className="lg:hidden bg-white border-b border-amber-200 px-4 pt-3 pb-6 space-y-4 shadow-lg">
           <div className="flex flex-col space-y-1">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 to={link.path}
                 onClick={(e) => handleNavClick(e, link)}
-                className="px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-800 transition-colors"
+                className="px-4 py-2.5 rounded-full text-sm font-medium text-[#1F2937] hover:bg-cream-100 hover:text-brand-800 transition-colors"
               >
                 {link.name}
               </Link>
@@ -252,7 +252,7 @@ export default function Navbar() {
                   size="md"
                   to="/request-demo"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="w-full border-brand-700/60 text-brand-800 hover:bg-brand-50"
+                  className="w-full border-brand-800/60 text-brand-800 hover:bg-cream-100"
                 >
                   Get a Demo
                 </Button>
@@ -282,7 +282,7 @@ export default function Navbar() {
                   size="md"
                   to="/request-demo"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="w-full border-brand-700/60 text-brand-800 hover:bg-brand-50"
+                  className="w-full border-brand-800/60 text-brand-800 hover:bg-cream-100"
                 >
                   Get a Demo
                 </Button>

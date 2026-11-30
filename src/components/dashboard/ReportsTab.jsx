@@ -338,7 +338,7 @@ export default function ReportsTab() {
         summaryLine.join(','),
       ].join('\n');
 
-    const filename = `Mealwise_Attendance_Report_${startDate}_to_${endDate}.csv`;
+    const filename = `BhojanIQ_Attendance_Report_${startDate}_to_${endDate}.csv`;
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
@@ -517,19 +517,19 @@ export default function ReportsTab() {
                   <Bar
                     dataKey="expectedPlates"
                     name="Expected Plates"
-                    fill="#1f5440"
+                    fill="#14532D"
                     radius={[4, 4, 0, 0]}
                   />
                   <Bar
                     dataKey="platesPrepared"
                     name="Plates Prepared"
-                    fill="#64a88b"
+                    fill="#F59E0B"
                     radius={[4, 4, 0, 0]}
                   />
                   <Bar
                     dataKey="platesServed"
                     name="Plates Served (Logged)"
-                    fill="#0f766e"
+                    fill="#15803d"
                     radius={[4, 4, 0, 0]}
                   />
                 </BarChart>

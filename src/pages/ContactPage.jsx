@@ -83,7 +83,7 @@ export default function ContactPage() {
                   <div>
                     <Badge variant="dark">Campus Dining Partnerships</Badge>
                     <h3 className="text-lg font-bold text-white mt-1.5">
-                      SmartBite Institutional Desk
+                      Bhojan IQ Institutional Desk
                     </h3>
                   </div>
                 </div>
@@ -101,10 +101,10 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-bold text-white">
-                        Institutional Partnerships
+                        Institutional Partnerships (Placeholder)
                       </p>
-                      <p className="text-brand-200">partnerships@smartbite.ai</p>
-                      <p className="text-brand-300">support@smartbite.ai</p>
+                      <p className="text-brand-200">hello@yourdomain.example</p>
+                      <p className="text-brand-300">support@yourdomain.example</p>
                     </div>
                   </div>
 
@@ -113,10 +113,10 @@ export default function ContactPage() {
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
-                      <p className="font-bold text-white">Direct Helpline</p>
-                      <p className="text-brand-200">+91 (80) 4568-2910</p>
+                      <p className="font-bold text-white">Direct Helpline (Placeholder)</p>
+                      <p className="text-brand-200">+91 00000 00000 (Placeholder)</p>
                       <p className="text-brand-300">
-                        +91 98450-11290 (WhatsApp Campus Desk)
+                        +91 00000 00000 (WhatsApp Campus Desk Placeholder)
                       </p>
                     </div>
                   </div>
@@ -126,9 +126,9 @@ export default function ContactPage() {
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
-                      <p className="font-bold text-white">Headquarters</p>
+                      <p className="font-bold text-white">Headquarters (Placeholder)</p>
                       <p className="text-brand-200">
-                        SmartBite Technologies Pvt. Ltd., 27th Main Road, HSR Layout Sector 2, Bengaluru, KA 560102
+                        Bhojan IQ Campus Desk, Your Institution / Office Address (Placeholder)
                       </p>
                     </div>
                   </div>

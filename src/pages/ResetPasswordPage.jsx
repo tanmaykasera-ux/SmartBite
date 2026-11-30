@@ -51,7 +51,7 @@ export default function ResetPasswordPage() {
             Reset Your Password
           </h1>
           <p className="text-xs text-slate-500 mt-1">
-            Choose a strong new password for your SmartBite account.
+            Choose a strong new password for your Bhojan IQ account.
           </p>
         </div>
 

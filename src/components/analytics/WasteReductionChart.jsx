@@ -23,9 +23,9 @@ export function WasteReductionAreaChart() {
               <stop offset="5%" stopColor="#94a3b8" stopOpacity={0.28} />
               <stop offset="95%" stopColor="#94a3b8" stopOpacity={0.02} />
             </linearGradient>
-            <linearGradient id="colorSmartBite" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%" stopColor="#1f5440" stopOpacity={0.35} />
-              <stop offset="95%" stopColor="#1f5440" stopOpacity={0.03} />
+            <linearGradient id="colorBhojanIq" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="5%" stopColor="#14532D" stopOpacity={0.35} />
+              <stop offset="95%" stopColor="#14532D" stopOpacity={0.03} />
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
@@ -33,19 +33,19 @@ export function WasteReductionAreaChart() {
             dataKey="day"
             axisLine={false}
             tickLine={false}
-            tick={{ fill: '#475569', fontSize: 12, fontWeight: 500 }}
+            tick={{ fill: '#1F2937', fontSize: 12, fontWeight: 500 }}
           />
           <YAxis
             axisLine={false}
             tickLine={false}
-            tick={{ fill: '#64748b', fontSize: 12 }}
+            tick={{ fill: '#6B7280', fontSize: 12 }}
           />
           <Tooltip
             contentStyle={{
               backgroundColor: '#ffffff',
-              borderRadius: '12px',
-              border: '1px solid #e2e8f0',
-              boxShadow: '0 10px 25px -5px rgba(15, 46, 34, 0.1)',
+              borderRadius: '16px',
+              border: '1px solid #fde68a',
+              boxShadow: '0 10px 25px -5px rgba(20, 83, 45, 0.1)',
               fontSize: '12px',
             }}
           />
@@ -62,19 +62,19 @@ export function WasteReductionAreaChart() {
           />
           <Area
             type="monotone"
-            dataKey="smartBitePreparedPlates"
-            name="SmartBite Guided Prep (plates)"
-            stroke="#1f5440"
+            dataKey="bhojanIqPreparedPlates"
+            name="Bhojan IQ Guided Prep (plates)"
+            stroke="#14532D"
             strokeWidth={2.5}
             fillOpacity={1}
-            fill="url(#colorSmartBite)"
+            fill="url(#colorBhojanIq)"
           />
           <Area
             type="monotone"
             dataKey="actualServedPlates"
             name="Actual Plates Served"
-            stroke="#418c6e"
-            strokeWidth={2}
+            stroke="#F59E0B"
+            strokeWidth={2.5}
             fill="none"
           />
         </AreaChart>
@@ -93,14 +93,14 @@ export function MealDemandBarChart() {
             dataKey="meal"
             axisLine={false}
             tickLine={false}
-            tick={{ fill: '#475569', fontSize: 12, fontWeight: 500 }}
+            tick={{ fill: '#1F2937', fontSize: 12, fontWeight: 500 }}
           />
-          <YAxis axisLine={false} tickLine={false} tick={{ fill: '#64748b', fontSize: 12 }} />
+          <YAxis axisLine={false} tickLine={false} tick={{ fill: '#6B7280', fontSize: 12 }} />
           <Tooltip
             contentStyle={{
               backgroundColor: '#ffffff',
-              borderRadius: '12px',
-              border: '1px solid #e2e8f0',
+              borderRadius: '16px',
+              border: '1px solid #fde68a',
               fontSize: '12px',
             }}
           />
@@ -109,20 +109,20 @@ export function MealDemandBarChart() {
             dataKey="attendingDefault"
             name="Attending (Default)"
             stackId="a"
-            fill="#1f5440"
+            fill="#14532D"
             radius={[0, 0, 4, 4]}
           />
           <Bar
             dataKey="guestBuffer"
             name="Guest & Safety Buffer (plates)"
             stackId="a"
-            fill="#64a88b"
+            fill="#F59E0B"
             radius={[6, 6, 0, 0]}
           />
           <Bar
             dataKey="markedNotComing"
             name="Marked Not Coming (Saved Plates)"
-            fill="#e2dfd5"
+            fill="#DC2626"
             radius={[6, 6, 0, 0]}
           />
         </BarChart>

@@ -71,7 +71,7 @@ export default function RequestDemoPage() {
               Book Your 14-Day Institutional Pilot
             </Badge>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-              See How Much Your Mess Can Save with SmartBite AI
+              See How Much Your Mess Can Save with Bhojan IQ
             </h1>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
               In a 30-minute walkthrough, our institutional dining specialists will show you how to forecast daily plate turnout, plan weekly menus, and onboard your students for free—while keeping 100% of their meal entitlement intact.
@@ -144,7 +144,7 @@ export default function RequestDemoPage() {
                 Already have a Student or Mess Owner account?
               </span>
               <Button variant="primary" size="sm" to="/login" icon={ArrowRight}>
-                Login to SmartBite
+                Login to Bhojan IQ
               </Button>
             </div>
           </RevealOnScroll>
@@ -348,7 +348,7 @@ export default function RequestDemoPage() {
                   >
                     {submitting
                       ? 'Scheduling Your Demo...'
-                      : 'Schedule My Custom SmartBite Demo'}
+                      : 'Schedule My Custom Bhojan IQ Demo'}
                   </Button>
                 </form>
               )}

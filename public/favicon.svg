@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bhojan IQ icon">
+  <title>Bhojan IQ</title>
+  <rect width="64" height="64" rx="16" fill="#14532D" />
+  <circle cx="48" cy="16" r="7" fill="#F59E0B" />
+  <path d="M18 22c0-2.2 1.8-4 4-4h14c2.2 0 4 1.8 4 4v5c0 7.7-6.3 14-14 14h-4c-2.2 0-4-1.8-4-4V22z" fill="#FFFBF5" />
+  <path d="M16 46h32a2 2 0 0 1 0 4H16a2 2 0 0 1 0-4z" fill="#F59E0B" />
+</svg>

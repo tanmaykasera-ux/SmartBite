@@ -30,7 +30,7 @@ export default function PricingPage() {
             badge="Indicative Institutional SaaS Pricing"
             badgeIcon={Sparkles}
             title="Mess Operators Subscribe."
-            highlight="Students Eat & Use SmartBite Free."
+            highlight="Students Eat & Use Bhojan IQ Free."
             subtitle="Indicative proposed plans for institutional kitchens and mess operators. Every plan includes unlimited free student accounts and unconditional student meal entitlement protection."
           />
 
@@ -45,13 +45,13 @@ export default function PricingPage() {
                   Are you a College or Hostel Student?
                 </p>
                 <p className="text-xs text-brand-800">
-                  SmartBite is <strong>₹0 forever for students</strong>. Your meal entitlement is never restricted.
+                  Bhojan IQ is <strong>₹0 forever for students</strong>. Your meal entitlement is never restricted.
                 </p>
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-2.5">
               <Button variant="primary" size="sm" to="/login" icon={ArrowRight}>
-                Login to SmartBite
+                Login to Bhojan IQ
               </Button>
               <Button
                 variant="secondary"
@@ -184,16 +184,16 @@ export default function PricingPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                q: 'Do students ever have to pay to use SmartBite?',
-                a: 'Never. SmartBite is 100% free for students. Mess owners, hostel administrations, or institutional food contractors subscribe because they benefit directly from better demand planning and reduced food waste.',
+                q: 'Do students ever have to pay to use Bhojan IQ?',
+                a: 'Never. Bhojan IQ is 100% free for students. Mess owners, hostel administrations, or institutional food contractors subscribe because they benefit directly from better demand planning and reduced food waste.',
               },
               {
                 q: 'What happens if a student does not submit a meal selection on the app?',
                 a: 'The student still gets their meal without any hassle or penalty! Students retain 100% of their existing meal entitlement regardless of whether they submit a selection. Our system includes a configurable walk-in buffer for unpolled students.',
               },
               {
-                q: 'Is SmartBite an online food ordering or delivery platform?',
-                a: 'No. SmartBite is an institutional B2B mess management platform designed for fixed-menu messes, hostels, and campus cafeterias to forecast attendance, plan weekly menus, and reduce plate waste.',
+                q: 'Is Bhojan IQ an online food ordering or delivery platform?',
+                a: 'No. Bhojan IQ is an institutional B2B mess management platform designed for fixed-menu messes, hostels, and campus cafeterias to forecast attendance, plan weekly menus, and reduce plate waste.',
               },
               {
                 q: 'How is return on investment (ROI) modeled for a mess?',

@@ -1,4 +1,4 @@
-// Initial Demo Mode seed data & landing page datasets for Mealwise (SmartBite) Institutional Dining Platform
+// Initial Demo Mode seed data & landing page datasets for Bhojan IQ Institutional Dining Platform
 import { getTodayDateStr, getTomorrowDateStr } from '../lib/dateUtils';
 
 const todayStr = getTodayDateStr();
@@ -375,13 +375,13 @@ export const initialNotifications = [
 ];
 
 export const demandAccuracyData = [
-  { day: 'Mon', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 1015, actualServedPlates: 985, wasteSavedPlates: 125 },
-  { day: 'Tue', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 1025, actualServedPlates: 995, wasteSavedPlates: 115 },
-  { day: 'Wed', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 1045, actualServedPlates: 1015, wasteSavedPlates: 95 },
-  { day: 'Thu', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 1000, actualServedPlates: 970, wasteSavedPlates: 140 },
-  { day: 'Fri', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 965, actualServedPlates: 940, wasteSavedPlates: 175 },
-  { day: 'Sat', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 870, actualServedPlates: 840, wasteSavedPlates: 270 },
-  { day: 'Sun', traditionalPreparedPlates: 1140, smartBitePreparedPlates: 1030, actualServedPlates: 1005, wasteSavedPlates: 110 },
+  { day: 'Mon', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 1015, actualServedPlates: 985, wasteSavedPlates: 125 },
+  { day: 'Tue', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 1025, actualServedPlates: 995, wasteSavedPlates: 115 },
+  { day: 'Wed', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 1045, actualServedPlates: 1015, wasteSavedPlates: 95 },
+  { day: 'Thu', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 1000, actualServedPlates: 970, wasteSavedPlates: 140 },
+  { day: 'Fri', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 965, actualServedPlates: 940, wasteSavedPlates: 175 },
+  { day: 'Sat', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 870, actualServedPlates: 840, wasteSavedPlates: 270 },
+  { day: 'Sun', traditionalPreparedPlates: 1140, bhojanIqPreparedPlates: 1030, actualServedPlates: 1005, wasteSavedPlates: 110 },
 ];
 
 export const mealAttendanceBreakdown = [
@@ -488,14 +488,14 @@ export const sampleTodayMenu = [
 export const testimonials = [
   {
     quote:
-      'Within 6 weeks of deploying SmartBite across our 4 hostel messes, our leftover plates dropped by 34% while student satisfaction scores rose from 3.2 to 4.7. Most importantly, students love that their meal entitlement is never restricted.',
+      'Within 6 weeks of deploying Bhojan IQ across our 4 hostel messes, our leftover plates dropped by 34% while student satisfaction scores rose from 3.2 to 4.7. Most importantly, students love that their meal entitlement is never restricted.',
     author: 'Dr. Arvind Deshmukh',
     role: 'Chief Hostel Warden, National Institute of Technology Campus',
     metric: '₹2.8 Lakhs/mo saved',
   },
   {
     quote:
-      'Friday dinners and exam weeks used to be a guessing game for our head chefs. SmartBite combines student skip polls with historical plate turnout so we know whether to prepare 880 plates or 1,090 plates before cooking begins.',
+      'Friday dinners and exam weeks used to be a guessing game for our head chefs. Bhojan IQ combines student skip polls with historical plate turnout so we know whether to prepare 880 plates or 1,090 plates before cooking begins.',
     author: 'Rajeshwari Nair',
     role: 'Director of Operations, Annapurna Institutional Catering',
     metric: '96.4% plate forecast accuracy',
@@ -754,10 +754,10 @@ export const initialPlatformUsers = [
   },
   {
     id: 'usr-admin-1',
-    full_name: 'SmartBite Platform Admin',
-    email: 'superadmin@smartbite.ai',
+    full_name: 'Bhojan IQ Platform Admin',
+    email: 'superadmin@yourdomain.example',
     role: 'super_admin',
-    college_name: 'SmartBite HQ Governance',
+    college_name: 'Bhojan IQ HQ Governance',
     mess_or_hostel: 'Global Access',
     is_active: true,
     joined_date: '2026-08-01',

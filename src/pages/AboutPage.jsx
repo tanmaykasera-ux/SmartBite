@@ -30,7 +30,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <RevealOnScroll className="lg:col-span-7 space-y-5">
               <Badge variant="green" icon={Leaf}>
-                About SmartBite • Eat Smart. Waste Less.
+                About Bhojan IQ • Waste less. Serve better.
               </Badge>
               <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
                 Re-Engineering Institutional Dining with{' '}
@@ -60,7 +60,7 @@ export default function AboutPage() {
                       Designed for messes, hostels &amp; institutional cafeterias
                     </p>
                   </div>
-                  <Badge variant="dark">Eat Smart</Badge>
+                  <Badge variant="dark">Waste less. Serve better.</Badge>
                 </div>
               </div>
             </RevealOnScroll>
@@ -89,7 +89,7 @@ export default function AboutPage() {
                   Our Entitlement-First Philosophy
                 </h2>
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  We believe technology in a hostel mess must build trust, never anxiety. Students already pay mess fees to their institution; therefore, SmartBite is <strong>100% free for students</strong> and <strong>never revokes meal entitlement</strong> even if a student forgets to submit a daily meal selection.
+                  We believe technology in a hostel mess must build trust, never anxiety. Students already pay mess fees to their institution; therefore, Bhojan IQ is <strong>100% free for students</strong> and <strong>never revokes meal entitlement</strong> even if a student forgets to submit a daily meal selection.
                 </p>
               </Card>
             </RevealOnScroll>
@@ -103,7 +103,7 @@ export default function AboutPage() {
           <SectionHeader
             badge="Transparent Institutional Model"
             badgeIcon={Sparkles}
-            title="How SmartBite Creates Value for"
+            title="How Bhojan IQ Creates Value for"
             highlight="Every Campus Stakeholder"
             subtitle="We are a pure-play B2B Institutional FoodTech SaaS—not a consumer food delivery app or restaurant marketplace."
           />
@@ -117,7 +117,7 @@ export default function AboutPage() {
                 Mess Owners &amp; Institutional Operators
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mess contractors, hostel committees, and university dining departments subscribe to SmartBite to publish weekly menus, forecast plate turnout, and reduce overproduction waste.
+                Mess contractors, hostel committees, and university dining departments subscribe to Bhojan IQ to publish weekly menus, forecast plate turnout, and reduce overproduction waste.
               </p>
             </Card>
 
@@ -129,7 +129,7 @@ export default function AboutPage() {
                 Hostel &amp; College Students
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Students use SmartBite free of charge to view the weekly menu, mark meals they plan to skip before the cutoff, and give honest taste feedback that directly improves the weekly menu.
+                Students use Bhojan IQ free of charge to view the weekly menu, mark meals they plan to skip before the cutoff, and give honest taste feedback that directly improves the weekly menu.
               </p>
             </Card>
 
@@ -146,14 +146,14 @@ export default function AboutPage() {
             </Card>
           </div>
 
-          {/* Comparison Table: SmartBite vs Delivery Apps vs Legacy Messes */}
+          {/* Comparison Table: Bhojan IQ vs Delivery Apps vs Legacy Messes */}
           <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-soft bg-white">
             <table className="w-full text-left border-collapse bg-white text-sm">
               <thead>
                 <tr className="bg-cream-100 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-600">
                   <th className="py-4 px-5">Dimension</th>
                   <th className="py-4 px-5 text-brand-800">
-                    SmartBite Institutional SaaS
+                    Bhojan IQ Institutional SaaS
                   </th>
                   <th className="py-4 px-5">Traditional Unassisted Mess</th>
                   <th className="py-4 px-5">Online Food Ordering Apps</th>
@@ -227,7 +227,7 @@ export default function AboutPage() {
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="text-3xl font-bold text-slate-900">
-            Bring SmartBite to Your Campus Dining Hall
+            Bring Bhojan IQ to Your Campus Dining Hall
           </h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
             Talk to our institutional food specialists to see how your hostel or cafeteria can plan menus and reduce daily waste.
@@ -239,7 +239,7 @@ export default function AboutPage() {
               to="/login"
               icon={ArrowRight}
             >
-              Login to SmartBite
+              Login to Bhojan IQ
             </Button>
             <Button
               variant="secondary"

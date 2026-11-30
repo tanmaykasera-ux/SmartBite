@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 /**
- * Reusable Professional Sidebar Navigation for SmartBite Dashboards
+ * Reusable Professional Sidebar Navigation for Bhojan IQ Dashboards
  * Supports both Mess Operator (B2B Paying Customer) and Student (Free User) modes.
  */
 export default function Sidebar({

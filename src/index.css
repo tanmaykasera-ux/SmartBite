@@ -2,41 +2,64 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-primary: #14532D;
+  --color-primary-dark: #0f3f22;
+  --color-primary-deep: #072413;
+  --color-accent: #F59E0B;
+  --color-danger: #DC2626;
+  --color-bg: #FFFBF5;
+  --color-surface: #FFFFFF;
+  --color-section-tint: #FFF3E0;
+  --color-text: #1F2937;
+  --color-text-muted: #6B7280;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Poppins', 'Inter', system-ui, sans-serif;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    background-color: var(--color-bg);
+    color: var(--color-text);
   }
 
   body {
-    @apply bg-cream-50 text-slate-900 font-sans antialiased;
+    @apply bg-cream-50 text-[#1F2937] font-sans antialiased;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply tracking-tight text-slate-900;
+    font-family: var(--font-heading);
+    @apply font-display tracking-tight text-[#1F2937];
   }
 }
 
 @layer components {
   .glass-card {
-    @apply bg-white/90 backdrop-blur-md border border-slate-200/80 shadow-soft;
+    border-radius: var(--radius-card);
+    @apply bg-white/95 backdrop-blur-md border border-amber-200/60 shadow-soft;
   }
   
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-800 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-brand-900 focus:outline-none focus:ring-2 focus:ring-brand-700 focus:ring-offset-2 active:scale-[0.99];
+    border-radius: var(--radius-pill);
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-800 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-brand-900 focus:outline-none focus:ring-2 focus:ring-saffron-500 focus:ring-offset-2 active:scale-[0.99];
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-white border border-slate-200 px-5 py-3 text-sm font-semibold text-slate-800 shadow-sm transition-all duration-200 hover:bg-cream-100 hover:border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 focus:ring-offset-2 active:scale-[0.99];
+    border-radius: var(--radius-pill);
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white border border-slate-200 px-5 py-3 text-sm font-semibold text-[#1F2937] shadow-sm transition-all duration-200 hover:bg-cream-100 hover:border-amber-300 focus:outline-none focus:ring-2 focus:ring-saffron-500 focus:ring-offset-2 active:scale-[0.99];
   }
 
   .bg-subtle-dots {
-    background-image: radial-gradient(rgba(22, 101, 52, 0.11) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(20, 83, 45, 0.10) 1px, transparent 1px);
     background-size: 22px 22px;
   }
 
   .bg-subtle-grid {
-    background-image: linear-gradient(to right, rgba(22, 101, 52, 0.06) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(22, 101, 52, 0.06) 1px, transparent 1px);
+    background-image: linear-gradient(to right, rgba(20, 83, 45, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(245, 158, 11, 0.07) 1px, transparent 1px);
     background-size: 36px 36px;
   }
 }

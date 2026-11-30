@@ -348,8 +348,8 @@ export default function OverviewTab({ onNavigateTab }) {
                 >
                   <defs>
                     <linearGradient id="prepPlatesGrad" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#1f5440" stopOpacity={0.3} />
-                      <stop offset="95%" stopColor="#1f5440" stopOpacity={0.02} />
+                      <stop offset="5%" stopColor="#14532D" stopOpacity={0.3} />
+                      <stop offset="95%" stopColor="#14532D" stopOpacity={0.02} />
                     </linearGradient>
                   </defs>
                   <CartesianGrid
@@ -361,12 +361,12 @@ export default function OverviewTab({ onNavigateTab }) {
                     dataKey="day"
                     axisLine={false}
                     tickLine={false}
-                    tick={{ fontSize: 12, fill: '#475569' }}
+                    tick={{ fontSize: 12, fill: '#1F2937' }}
                   />
                   <YAxis
                     axisLine={false}
                     tickLine={false}
-                    tick={{ fontSize: 12, fill: '#64748b' }}
+                    tick={{ fontSize: 12, fill: '#6B7280' }}
                   />
                   <Tooltip
                     formatter={(val, name) => [`${val} plates`, name]}
@@ -376,7 +376,7 @@ export default function OverviewTab({ onNavigateTab }) {
                     type="monotone"
                     dataKey="platesPrepared"
                     name="Plates Prepared"
-                    stroke="#1f5440"
+                    stroke="#14532D"
                     strokeWidth={2.5}
                     fill="url(#prepPlatesGrad)"
                   />
@@ -384,8 +384,8 @@ export default function OverviewTab({ onNavigateTab }) {
                     type="monotone"
                     dataKey="platesServed"
                     name="Plates Served"
-                    stroke="#418c6e"
-                    strokeWidth={2}
+                    stroke="#F59E0B"
+                    strokeWidth={2.5}
                     fill="none"
                   />
                 </AreaChart>
@@ -453,7 +453,7 @@ export default function OverviewTab({ onNavigateTab }) {
                   <Bar
                     dataKey="leftoverPlates"
                     name="Leftover Plates"
-                    fill="#1f5440"
+                    fill="#F59E0B"
                     radius={[6, 6, 0, 0]}
                   />
                 </BarChart>

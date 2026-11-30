@@ -126,65 +126,65 @@ export function DataProvider({ children }) {
   // Shared Mess & Operational State
   const [messProfile, setMessProfile] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_mess_profile', initialMessProfile)
+      ? loadDemoLocal('bhojaniq_demo_mess_profile', initialMessProfile)
       : createEmptyMessProfile(user)
   );
   const [menus, setMenus] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_menus', initialMenus) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_menus', initialMenus) : []
   );
   const [students, setStudents] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_students', initialStudentsList) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_students', initialStudentsList) : []
   );
   const [attendanceResponses, setAttendanceResponses] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_attendance_responses', initialAttendanceResponses)
+      ? loadDemoLocal('bhojaniq_demo_attendance_responses', initialAttendanceResponses)
       : []
   );
   const [attendanceRecords, setAttendanceRecords] = useState([]);
   const [historicalSelections, setHistoricalSelections] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_hist_selections', initialHistoricalSelections)
+      ? loadDemoLocal('bhojaniq_demo_hist_selections', initialHistoricalSelections)
       : []
   );
   const [forecastOverridesMap, setForecastOverridesMap] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_forecast_overrides_map', {}) : {}
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_forecast_overrides_map', {}) : {}
   );
   const [holidaysEvents, setHolidaysEvents] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_holidays_events', initialHolidaysEvents)
+      ? loadDemoLocal('bhojaniq_demo_holidays_events', initialHolidaysEvents)
       : []
   );
   const [wasteLogs, setWasteLogs] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_waste_logs', initialWasteLogs) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_waste_logs', initialWasteLogs) : []
   );
   const [weeklySeries, setWeeklySeries] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_weekly_series', weeklyConsumptionVsWasteSeries)
+      ? loadDemoLocal('bhojaniq_demo_weekly_series', weeklyConsumptionVsWasteSeries)
       : []
   );
   const [feedbackList, setFeedbackList] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_feedback', initialFeedbackList) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_feedback', initialFeedbackList) : []
   );
   const [notifications, setNotifications] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_notifications', initialNotifications)
+      ? loadDemoLocal('bhojaniq_demo_notifications', initialNotifications)
       : []
   );
 
   // Student Portal State
   const [studentSelectionsMap, setStudentSelectionsMap] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_student_selections_map', initialStudentSelectionsMap)
+      ? loadDemoLocal('bhojaniq_demo_student_selections_map', initialStudentSelectionsMap)
       : {}
   );
   const [studentMealHistory, setStudentMealHistory] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_student_meal_history', initialStudentMealHistory)
+      ? loadDemoLocal('bhojaniq_demo_student_meal_history', initialStudentMealHistory)
       : []
   );
   const [studentProfile, setStudentProfile] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_student_profile', {
+      ? loadDemoLocal('bhojaniq_demo_student_profile', {
           full_name: 'Aarav Sharma',
           email: 'aarav.sharma@nit.edu.in',
           student_roll_id: '2024CS101',
@@ -201,30 +201,30 @@ export function DataProvider({ children }) {
 
   // Super Admin State
   const [colleges, setColleges] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_colleges', initialColleges) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_colleges', initialColleges) : []
   );
   const [messesList, setMessesList] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_messes_list', initialMessesList) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_messes_list', initialMessesList) : []
   );
   const [platformUsers, setPlatformUsers] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_platform_users', initialPlatformUsers)
+      ? loadDemoLocal('bhojaniq_demo_platform_users', initialPlatformUsers)
       : []
   );
   const [subscriptionPlans, setSubscriptionPlans] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_subscription_plans', pricingPlans) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_subscription_plans', pricingPlans) : []
   );
   const [activeSubscriptions, setActiveSubscriptions] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_active_subscriptions', initialActiveSubscriptions)
+      ? loadDemoLocal('bhojaniq_demo_active_subscriptions', initialActiveSubscriptions)
       : []
   );
   const [paymentRecords, setPaymentRecords] = useState(() =>
-    isDemoMode ? loadDemoLocal('sb_demo_payment_records', initialPaymentsList) : []
+    isDemoMode ? loadDemoLocal('bhojaniq_demo_payment_records', initialPaymentsList) : []
   );
   const [supportTickets, setSupportTickets] = useState(() =>
     isDemoMode
-      ? loadDemoLocal('sb_demo_support_tickets', initialSupportTickets)
+      ? loadDemoLocal('bhojaniq_demo_support_tickets', initialSupportTickets)
       : []
   );
   const [platformGrowthSeries, setPlatformGrowthSeries] = useState(() =>
@@ -234,27 +234,27 @@ export function DataProvider({ children }) {
   // Persist to localStorage ONLY when in Demo Mode
   useEffect(() => {
     if (!isDemoMode) return;
-    saveDemoLocal('sb_demo_mess_profile', messProfile);
-    saveDemoLocal('sb_demo_menus', menus);
-    saveDemoLocal('sb_demo_students', students);
-    saveDemoLocal('sb_demo_attendance_responses', attendanceResponses);
-    saveDemoLocal('sb_demo_hist_selections', historicalSelections);
-    saveDemoLocal('sb_demo_forecast_overrides_map', forecastOverridesMap);
-    saveDemoLocal('sb_demo_holidays_events', holidaysEvents);
-    saveDemoLocal('sb_demo_waste_logs', wasteLogs);
-    saveDemoLocal('sb_demo_weekly_series', weeklySeries);
-    saveDemoLocal('sb_demo_feedback', feedbackList);
-    saveDemoLocal('sb_demo_notifications', notifications);
-    saveDemoLocal('sb_demo_student_selections_map', studentSelectionsMap);
-    saveDemoLocal('sb_demo_student_meal_history', studentMealHistory);
-    saveDemoLocal('sb_demo_student_profile', studentProfile);
-    saveDemoLocal('sb_demo_colleges', colleges);
-    saveDemoLocal('sb_demo_messes_list', messesList);
-    saveDemoLocal('sb_demo_platform_users', platformUsers);
-    saveDemoLocal('sb_demo_subscription_plans', subscriptionPlans);
-    saveDemoLocal('sb_demo_active_subscriptions', activeSubscriptions);
-    saveDemoLocal('sb_demo_payment_records', paymentRecords);
-    saveDemoLocal('sb_demo_support_tickets', supportTickets);
+    saveDemoLocal('bhojaniq_demo_mess_profile', messProfile);
+    saveDemoLocal('bhojaniq_demo_menus', menus);
+    saveDemoLocal('bhojaniq_demo_students', students);
+    saveDemoLocal('bhojaniq_demo_attendance_responses', attendanceResponses);
+    saveDemoLocal('bhojaniq_demo_hist_selections', historicalSelections);
+    saveDemoLocal('bhojaniq_demo_forecast_overrides_map', forecastOverridesMap);
+    saveDemoLocal('bhojaniq_demo_holidays_events', holidaysEvents);
+    saveDemoLocal('bhojaniq_demo_waste_logs', wasteLogs);
+    saveDemoLocal('bhojaniq_demo_weekly_series', weeklySeries);
+    saveDemoLocal('bhojaniq_demo_feedback', feedbackList);
+    saveDemoLocal('bhojaniq_demo_notifications', notifications);
+    saveDemoLocal('bhojaniq_demo_student_selections_map', studentSelectionsMap);
+    saveDemoLocal('bhojaniq_demo_student_meal_history', studentMealHistory);
+    saveDemoLocal('bhojaniq_demo_student_profile', studentProfile);
+    saveDemoLocal('bhojaniq_demo_colleges', colleges);
+    saveDemoLocal('bhojaniq_demo_messes_list', messesList);
+    saveDemoLocal('bhojaniq_demo_platform_users', platformUsers);
+    saveDemoLocal('bhojaniq_demo_subscription_plans', subscriptionPlans);
+    saveDemoLocal('bhojaniq_demo_active_subscriptions', activeSubscriptions);
+    saveDemoLocal('bhojaniq_demo_payment_records', paymentRecords);
+    saveDemoLocal('bhojaniq_demo_support_tickets', supportTickets);
   }, [
     isDemoMode,
     messProfile,
@@ -283,56 +283,56 @@ export function DataProvider({ children }) {
   // Switch between Demo Mode and Live Supabase Mode cleanly when auth state changes
   useEffect(() => {
     if (isDemoMode) {
-      setMessProfile(loadDemoLocal('sb_demo_mess_profile', initialMessProfile));
-      setMenus(loadDemoLocal('sb_demo_menus', initialMenus));
-      setStudents(loadDemoLocal('sb_demo_students', initialStudentsList));
+      setMessProfile(loadDemoLocal('bhojaniq_demo_mess_profile', initialMessProfile));
+      setMenus(loadDemoLocal('bhojaniq_demo_menus', initialMenus));
+      setStudents(loadDemoLocal('bhojaniq_demo_students', initialStudentsList));
       setAttendanceResponses(
-        loadDemoLocal('sb_demo_attendance_responses', initialAttendanceResponses)
+        loadDemoLocal('bhojaniq_demo_attendance_responses', initialAttendanceResponses)
       );
       setAttendanceRecords([]);
       setHistoricalSelections(
-        loadDemoLocal('sb_demo_hist_selections', initialHistoricalSelections)
+        loadDemoLocal('bhojaniq_demo_hist_selections', initialHistoricalSelections)
       );
-      setForecastOverridesMap(loadDemoLocal('sb_demo_forecast_overrides_map', {}));
+      setForecastOverridesMap(loadDemoLocal('bhojaniq_demo_forecast_overrides_map', {}));
       setHolidaysEvents(
-        loadDemoLocal('sb_demo_holidays_events', initialHolidaysEvents)
+        loadDemoLocal('bhojaniq_demo_holidays_events', initialHolidaysEvents)
       );
-      setWasteLogs(loadDemoLocal('sb_demo_waste_logs', initialWasteLogs));
+      setWasteLogs(loadDemoLocal('bhojaniq_demo_waste_logs', initialWasteLogs));
       setWeeklySeries(
-        loadDemoLocal('sb_demo_weekly_series', weeklyConsumptionVsWasteSeries)
+        loadDemoLocal('bhojaniq_demo_weekly_series', weeklyConsumptionVsWasteSeries)
       );
-      setFeedbackList(loadDemoLocal('sb_demo_feedback', initialFeedbackList));
+      setFeedbackList(loadDemoLocal('bhojaniq_demo_feedback', initialFeedbackList));
       setNotifications(
-        loadDemoLocal('sb_demo_notifications', initialNotifications)
+        loadDemoLocal('bhojaniq_demo_notifications', initialNotifications)
       );
       setStudentSelectionsMap(
         loadDemoLocal(
-          'sb_demo_student_selections_map',
+          'bhojaniq_demo_student_selections_map',
           initialStudentSelectionsMap
         )
       );
       setStudentMealHistory(
-        loadDemoLocal('sb_demo_student_meal_history', initialStudentMealHistory)
+        loadDemoLocal('bhojaniq_demo_student_meal_history', initialStudentMealHistory)
       );
-      setColleges(loadDemoLocal('sb_demo_colleges', initialColleges));
-      setMessesList(loadDemoLocal('sb_demo_messes_list', initialMessesList));
+      setColleges(loadDemoLocal('bhojaniq_demo_colleges', initialColleges));
+      setMessesList(loadDemoLocal('bhojaniq_demo_messes_list', initialMessesList));
       setPlatformUsers(
-        loadDemoLocal('sb_demo_platform_users', initialPlatformUsers)
+        loadDemoLocal('bhojaniq_demo_platform_users', initialPlatformUsers)
       );
       setSubscriptionPlans(
-        loadDemoLocal('sb_demo_subscription_plans', pricingPlans)
+        loadDemoLocal('bhojaniq_demo_subscription_plans', pricingPlans)
       );
       setActiveSubscriptions(
         loadDemoLocal(
-          'sb_demo_active_subscriptions',
+          'bhojaniq_demo_active_subscriptions',
           initialActiveSubscriptions
         )
       );
       setPaymentRecords(
-        loadDemoLocal('sb_demo_payment_records', initialPaymentsList)
+        loadDemoLocal('bhojaniq_demo_payment_records', initialPaymentsList)
       );
       setSupportTickets(
-        loadDemoLocal('sb_demo_support_tickets', initialSupportTickets)
+        loadDemoLocal('bhojaniq_demo_support_tickets', initialSupportTickets)
       );
       setPlatformGrowthSeries(demoPlatformGrowthSeries);
     } else {

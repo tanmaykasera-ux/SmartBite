@@ -121,7 +121,7 @@ export default function AdminDashboardPage() {
 
   // 9. Platform Settings state
   const [platformSettings, setPlatformSettings] = useState({
-    platform_name: 'SmartBite Institutional Cloud',
+    platform_name: 'Bhojan IQ Institutional Cloud',
     support_sla_hours: 4,
     default_entitlement_protection: true,
     require_college_verification: true,
@@ -137,7 +137,7 @@ export default function AdminDashboardPage() {
     let publicContacts = [];
     try {
       publicDemoReqs = JSON.parse(
-        localStorage.getItem('smartbite_demo_requests') || '[]'
+        localStorage.getItem('bhojaniq_demo_requests') || '[]'
       ).map((r, i) => ({
         id: r.id || `demo-local-${i}`,
         ticket_type: 'demo_request',
@@ -153,7 +153,7 @@ export default function AdminDashboardPage() {
           `Requested product walkthrough for ${r.student_capacity || 500} students (${r.city || 'India'}).`,
       }));
       publicContacts = JSON.parse(
-        localStorage.getItem('smartbite_contact_messages') || '[]'
+        localStorage.getItem('bhojaniq_contact_messages') || '[]'
       ).map((c, i) => ({
         id: c.id || `contact-local-${i}`,
         ticket_type: 'contact_query',
@@ -314,10 +314,10 @@ export default function AdminDashboardPage() {
                 <Leaf className="w-5 h-5 text-brand-300" />
               </div>
               <div>
-                <span className="text-lg font-extrabold tracking-tight text-white">
-                  Smart<span className="text-brand-400">Bite</span>
+                <span className="text-lg font-display font-extrabold tracking-tight text-white">
+                  Bhojan <span className="text-saffron-400">IQ</span>
                 </span>
-                <span className="block text-[10px] font-semibold uppercase tracking-widest text-amber-300">
+                <span className="block text-[10px] font-semibold uppercase tracking-widest text-saffron-300">
                   Super Admin Console
                 </span>
               </div>
@@ -398,10 +398,10 @@ export default function AdminDashboardPage() {
         <div className="p-4 border-t border-brand-900 space-y-3">
           <div className="p-3 rounded-xl bg-brand-900/60 border border-brand-800 text-[11px] text-brand-200">
             <p className="font-bold text-white flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
+              <ShieldCheck className="w-3.5 h-3.5 text-saffron-400" />
               Super Admin RBAC Enforced
             </p>
-            Signed in as {user?.email || 'admin@smartbite.in'}
+            Signed in as {user?.email || 'admin@yourdomain.example'}
           </div>
 
           <button
@@ -472,7 +472,7 @@ export default function AdminDashboardPage() {
                       Live SaaS Platform Telemetry
                     </Badge>
                     <h2 className="text-2xl font-extrabold text-white pt-1">
-                      SmartBite Multi-Campus Command Center
+                      Bhojan IQ Multi-Campus Command Center
                     </h2>
                     <p className="text-xs text-brand-200 max-w-2xl">
                       All metrics below are dynamically aggregated from registered colleges, active messes, student enrollments, B2B subscriptions, and logged food waste records.
@@ -1778,7 +1778,7 @@ export default function AdminDashboardPage() {
                       Campus Adoption &amp; Active Student Usage
                     </h3>
                     <p className="text-xs text-slate-500">
-                      Active students using SmartBite weekly menus &amp; attendance polls
+                      Active students using Bhojan IQ weekly menus &amp; attendance polls
                     </p>
                   </div>
                   <div className="h-72 w-full">
@@ -1817,7 +1817,7 @@ export default function AdminDashboardPage() {
                   Platform Governance &amp; Security Configuration
                 </h2>
                 <p className="text-xs text-slate-500">
-                  Global SmartBite policy rules enforced across all registered colleges and messes.
+                  Global Bhojan IQ policy rules enforced across all registered colleges and messes.
                 </p>
               </div>
 
